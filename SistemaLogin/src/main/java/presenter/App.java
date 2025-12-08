@@ -1,6 +1,6 @@
 package presenter;
 
-import model.UsuarioDAO;
+import com.meusistema.model.*;
 import model.DatabaseConnection;
 import java.sql.Connection;
 import java.sql.ResultSet;
