@@ -9,20 +9,20 @@ import java.sql.Statement;
 
 public class App {
     
-    public static void main(String[] args) {
-        
-        // Boas práticas do Swing: Iniciar na thread de eventos
-        java.awt.EventQueue.invokeLater(new Runnable() {
-            public void run() {
-                UsuarioDAO dao = new UsuarioDAO();
-                dao.criarTabelaUsuario();
-                listTables(DatabaseConnection.connect());
-                //new TelaLogin().setVisible(true);
-                //System.out.println(".run()");
-            }
-
-        });
-    }
+//    public static void main(String[] args) {
+//        
+//        // Boas práticas do Swing: Iniciar na thread de eventos
+//        java.awt.EventQueue.invokeLater(new Runnable() {
+//            public void run() {
+//                UsuarioDAO dao = new UsuarioDAO();
+//                dao.criarTabelaUsuario();
+//                listTables(DatabaseConnection.connect());
+//                //new TelaLogin().setVisible(true);
+//                //System.out.println(".run()");
+//            }
+//
+//        });
+//    }
     
     public static void listTables(Connection conn) {
         // Consulta o sqlite_master para encontrar todas as tabelas
